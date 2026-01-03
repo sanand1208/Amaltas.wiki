@@ -1,3 +1,4 @@
 Welcome to the Amaltas wiki!
-[Concrete](Concrete)
+
+1. [Concrete](Concrete)
 
